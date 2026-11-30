@@ -1,22 +1,22 @@
 {
   "username": "niralichandra",
-  "generated_at": "2026-11-29T15:41:16Z",
+  "generated_at": "2026-11-30T19:27:41Z",
   "range": {
     "start": "2025-11-30",
+    "end": "2026-11-30"
+  },
+  "total_contributions": 112,
+  "active_days": 48,
+  "avg_per_active_day": 2.3,
+  "current_streak": {
+    "length": 42,
+    "start": "2026-10-19",
     "end": "2026-11-29"
   },
-  "total_contributions": 111,
-  "active_days": 47,
-  "avg_per_active_day": 2.4,
-  "current_streak": {
-    "length": 41,
-    "start": "2026-10-19",
-    "end": "2026-11-28"
-  },
   "longest_streak": {
-    "length": 41,
+    "length": 42,
     "start": "2026-10-19",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-10-21",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 28
+      "total": 29
     }
   ],
   "days": [
@@ -1535,6 +1535,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ]
